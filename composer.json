@@ -38,7 +38,7 @@
         "psr/log": "^3.0",
         "php-mcp/server": "^1.0",
         "php-mcp/schema": "^1.0",
-        "react/event-loop": "^1.5",
+        "react/event-loop": "^1.6",
         "react/stream": "^1.4"
     },
     "require-dev": {
